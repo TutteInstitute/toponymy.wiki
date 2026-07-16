@@ -4,7 +4,7 @@ Welcome to the Toponymy developer documentation! This guide will help you set up
 ## Ways to Contribute
 Contributions of all kinds are welcome. Here are some of the ways that you can contribute to Toponymy:
 
-1. **File an issue.** The easiest contribution to make is to [[file an issue](https://github.com/TutteInstitute/toponymy/issues/new)](https://github.com/TutteInstitute/toponymy/issues/new). Before filing an issue, please do a cursory search of [[existing issues](https://github.com/TutteInstitute/toponymy/issues?utf8=%E2%9C%93&q=is%3Aissue)](https://github.com/TutteInstitute/toponymy/issues?utf8=%E2%9C%93&q=is%3Aissue). It also helps, but is not necessary, if you can provide clear instruction for how to reproduce a problem. If you have resolved an issue yourself please consider contributing the issue and solution so others can benefit from your work.
+1. **File an issue.** The easiest contribution to make is to [file an issue](https://github.com/TutteInstitute/toponymy/issues/new). Before filing an issue, please do a cursory search of [existing issues](https://github.com/TutteInstitute/toponymy/issues?utf8=%E2%9C%93&q=is%3Aissue). It also helps, but is not necessary, if you can provide clear instruction for how to reproduce a problem. If you have resolved an issue yourself please consider contributing the issue and solution so others can benefit from your work.
 2. **Improve documentation.** Contributing to documentation is the easiest way to get started with development. Anything that *you*  as a new user found hard to understand, or difficult to work out, is an excellent place to begin.
 3. **Submit a PR.** Code contributions are always welcome, from simple bug fixes, to new features. The authors will endeavour to help walk you through any issues in the pull request discussion, so please feel free to open a pull request even if you are new to such things.
 4. **Add an example.** Example notebooks serve as both documentation and testable code. If you have a use case that you think would be helpful to others or would help to round out the test suite, please consider adding an example.
@@ -15,7 +15,7 @@ Contributions of all kinds are welcome. Here are some of the ways that you can c
 - uv
 - Python 3.10 or newer (3.10, 3.11, or 3.12 recommended) (can be handled by uv)
 - Git
-- [[Ollama](https://ollama.com/download)](https://ollama.com/download)
+- [Ollama](https://ollama.com/download)
 
 ### Development Environment Setup
 
@@ -65,7 +65,7 @@ Contributions of all kinds are welcome. Here are some of the ways that you can c
 5. Address any feedback from code reviewers
 6. Once approved, your changes will be merged
 
-If you are fixing a known issue please add the issue number to the PR message. If you are fixing a new issue, feel free to file an issue and then reference it in the PR. You can [[browse open issues](https://github.com/TutteInstitute/datamapplot/issues)](https://github.com/TutteInstitute/datamapplot/issues) to find something to work on.
+If you are fixing a known issue please add the issue number to the PR message. If you are fixing a new issue, feel free to file an issue and then reference it in the PR. You can [browse open issues](https://github.com/TutteInstitute/toponymy/issues) to find something to work on.
 
 ### Testing
 
@@ -74,6 +74,7 @@ Toponmy  uses `pytest`. The tests live under `toponymy/tests/`. has several type
 1. **Unit tests**: Testing individual components. Runs on PRs. 
 2. **External tests**: Tests API calls to some LLM providers. Runs on a nightly schedule
 3. **Notebook Tests**: Tests the read the docs notebooks run to completion. Runs *Getting Started* and changed notebooks on PR. Runs all docs notebooks on a weekly cadence.
+
 #### Running the tests
 
 Run all tests:
@@ -96,7 +97,7 @@ uv run pytest toponymy/tests --show-capture=no -v --disable-warnings \
 --cov=toponymy/ --cov-report=xml --cov-report=html
 ```
 ## Continuous Integration
-Toponymy uses [[Azure Pipelines](https://dev.azure.com/TutteInstitute/build-pipelines/_build?definitionId=31)](https://dev.azure.com/TutteInstitute/build-pipelines/_build?definitionId=31) for continuous integration testing.
+Toponymy uses [Azure Pipelines](https://dev.azure.com/TutteInstitute/build-pipelines/_build?definitionId=31) for continuous integration testing.
 
 ### CI Configuration
 The CI pipeline runs on:
@@ -105,7 +106,7 @@ The CI pipeline runs on:
 - Linux only right now
 ### Finding Test Results in CI
 
-1. Go to the  [[Azure Pipelines](https://dev.azure.com/TutteInstitute/build-pipelines/_build?definitionId=31)](https://dev.azure.com/TutteInstitute/build-pipelines/_build?definitionId=31) for the repository
+1. Go to the  [Azure Pipelines](https://dev.azure.com/TutteInstitute/build-pipelines/_build?definitionId=31) for the repository
 2. Select the build you're interested in
 3. Navigate to the "Tests" tab to see test results
 ### Handling CI Failures
@@ -145,11 +146,11 @@ Toponymy uses Sphinx with Read the Docs for documentation. Documentation is writ
 ## Troubleshooting
 
 ### Getting Help
-- [[Open an issue](https://github.com/TutteInstitute/topnymy/issues/new)](https://github.com/TutteInstitute/topnymy/issues/new) on GitHub
-- Ask questions in [[Discussions](https://github.com/TutteInstitute/toponymy/discussions)](https://github.com/TutteInstitute/toponymy/discussions)
-- Check [[existing documentation](https://toponymy.readthedocs.io/en/latest/)](https://toponymy.readthedocs.io/en/latest/)
+- [Open an issue](https://github.com/TutteInstitute/toponymy/issues/new) on GitHub
+- Ask questions in [Discussions](https://github.com/TutteInstitute/toponymy/discussions)
+- Check [existing documentation](https://toponymy.readthedocs.io/en/latest/)
 
 ### Helpful Resources
-- [[NumPy Docstring Guide](https://numpydoc.readthedocs.io/en/latest/format.html)](https://numpydoc.readthedocs.io/en/latest/format.html)
-- [[Sphinx Documentation](https://www.sphinx-doc.org/)](https://www.sphinx-doc.org/)
-- [[Azure Pipelines Documentation](https://learn.microsoft.com/en-us/azure/devops/pipelines/)](https://learn.microsoft.com/en-us/azure/devops/pipelines/)
+- [NumPy Docstring Guide](https://numpydoc.readthedocs.io/en/latest/format.html)
+- [Sphinx Documentation](https://www.sphinx-doc.org/)
+- [Azure Pipelines Documentation](https://learn.microsoft.com/en-us/azure/devops/pipelines/)
