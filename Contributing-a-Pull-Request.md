@@ -8,4 +8,4 @@ Here's the recommended process for contributing pull requests:
 6. Address any feedback from code reviewers
 7. Once approved, your changes will be merged
 
-If you are fixing a known issue please add the issue number to the PR message. If you are fixing a new issue, feel free to file an issue and then reference it in the PR. You can [[browse open issues](https://github.com/TutteInstitute/datamapplot/issues)](https://github.com/TutteInstitute/datamapplot/issues) to find something to work on.
+If you are fixing a known issue please add the issue number to the PR message. If you are fixing a new issue, feel free to file an issue and then reference it in the PR. You can [browse open issues](https://github.com/TutteInstitute/datamapplot/issues) to find something to work on.
