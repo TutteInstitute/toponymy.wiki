@@ -8,7 +8,7 @@ Contributions of all kinds are welcome. Here are some of the ways that you can c
 1. **File an issue.** The easiest contribution to make is to [file an issue](https://github.com/TutteInstitute/toponymy/issues/new). Please do a quick search of [existing issues](https://github.com/TutteInstitute/toponymy/issues?utf8=%E2%9C%93&q=is%3Aissue) first, and include steps to reproduce if you can.
 2. **Improve documentation.** Anything you found hard to understand as a new user is an excellent place to start. See [[Writing Documentation]].
 3. **Submit a PR.** Bug fixes and new features are always welcome — see [[Contributing a Pull Request]] for the process. Don't hesitate to open a PR even if you're new to this; reviewers will help.
-4. **Add an example.** Example notebooks serve as both documentation and testable code. See [[Adding Your First Notebook]] to get started.
+4. **Add an example.** Example notebooks serve as both documentation and testable code. 
 
 ## Getting Started
 
@@ -17,7 +17,6 @@ New to the project? Start here:
 - **[[Setting Up Your Development Environment]]** — clone the repo, install dependencies
 - **[[Contributing a Pull Request]]** — the PR process, from branch to merge.
 - **[[Writing Documentation]]** — building the docs locally and what goes into writing documentation.
-- **[[Adding Your First Notebook]]** - adding examples documentation notebooks.
 
 ## Testing and Debugging
 - **[[Running the Test Suite]]** — how to run unit, external, and notebook tests locally.
