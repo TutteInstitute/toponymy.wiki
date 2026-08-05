@@ -4,7 +4,7 @@ There are a few requirements needed for easily running the test suite and buildi
 - uv
 - Python 3.10 or newer (3.10, 3.11, or 3.12 recommended) (can be handled by uv)
 - Git
-- [[Ollama](https://ollama.com/download)](https://ollama.com/download)
+- [Ollama](https://ollama.com/download)]
 
 ### Development Environment Setup
 
