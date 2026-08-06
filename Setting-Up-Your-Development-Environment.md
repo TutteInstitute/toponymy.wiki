@@ -24,4 +24,4 @@ There are a few requirements needed for easily running the test suite and buildi
       # For documentation development (read the docs)
       uv sync --extra dev --extra example-notebooks --extra doc
 ```
-3. **Install Ollama**: See https://ollama.com/download. Optional, but needed for running the full test suite locally.
+3. **Install Ollama**: See https://ollama.com/download and `ollama pull llama3.2:1b`. Optional, but needed for running the full test suite locally.
