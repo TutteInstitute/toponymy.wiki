@@ -27,6 +27,7 @@ New to the project? Start here:
 ## Reference
 - **[[CI Configuration]]** — what runs where, and on what schedule.
 - **[[Notebook Testing Reference]]** — config options, environment variables, CLI flags.
+- **[[Toponymy Modular Design]]** - TBD
 
 ## Troubleshooting & Getting Help
 
