@@ -13,7 +13,7 @@ Contributions of all kinds are welcome. Here are some of the ways that you can c
 ## Getting Started
 
 New to the project? Start here:
-- **[[Toponymy Architecture]]** - give the internal architecture documentation a quick read
+- **[[Toponymy Architecture]]** — give the internal architecture documentation a quick read
 - **[[Setting Up Your Development Environment]]** — clone the repo, install dependencies
 - **[[Contributing a Pull Request]]** — the PR process, from branch to merge.
 - **[[Writing Documentation]]** — building the docs locally and what goes into writing documentation.
