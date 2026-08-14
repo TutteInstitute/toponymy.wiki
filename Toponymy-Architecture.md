@@ -1,5 +1,3 @@
-# Toponymy Architecture
-
 ## Overview
 
 Toponymy builds hierarchical topic models from a collection of objects and a layered clustering structure.
