@@ -13,10 +13,10 @@ Contributions of all kinds are welcome. Here are some of the ways that you can c
 ## Getting Started
 
 New to the project? Start here:
-- **[[Toponymy Architecture]]** — give the internal architecture documentation a quick read
 - **[[Setting Up Your Development Environment]]** — clone the repo, install dependencies
 - **[[Contributing a Pull Request]]** — the PR process, from branch to merge.
 - **[[Writing Documentation]]** — building the docs locally and what goes into writing documentation.
+- **[[Toponymy Architecture]]** — give the internal architecture documentation a quick read
 
 ## Testing and Debugging
 - **[[Running the Test Suite]]** — how to run unit, external, and notebook tests locally.
@@ -27,7 +27,6 @@ New to the project? Start here:
 ## Reference
 - **[[CI Configuration]]** — what runs where, and on what schedule.
 - **[[Notebook Testing Reference]]** — config options, environment variables, CLI flags.
-- **[[Toponymy Modular Design]]** - TBD
 
 ## Troubleshooting & Getting Help
 
