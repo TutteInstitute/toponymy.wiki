@@ -4,6 +4,7 @@ Here's the recommended process for contributing pull requests:
 2. Fork the repository and create a branch on your fork
 3. Make your changes and commit them
 4. [Run the tests locally](https://github.com/TutteInstitute/toponymy/wiki/Running-the-Test-Suite) and check the results
+5. Run `black` on your branch (`uv run black .` from the repo root)
 5. Create a pull request and make sure CI tests pass
 6. Address any feedback from code reviewers
 7. Once approved, your changes will be merged
