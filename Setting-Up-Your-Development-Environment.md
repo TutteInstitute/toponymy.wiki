@@ -32,4 +32,4 @@ There are a few requirements needed for easily running the test suite and buildi
 
 4. **Install Ollama**: See https://ollama.com/download and `ollama pull llama3.2:1b`. Optional, but needed for running the full test suite locally.
 
-5. **Set up `black` with your IDE**: Optionally integrate the [black code formatter](https://github.com/python/black) with your IDE of choice. (If you'd rather not you can run `uv run black .` from the repo root instead). 
+5. **Set up `black` with your IDE**: Optionally integrate the [black code formatter](https://github.com/python/black) with your IDE of choice. (If you'd rather not you can run `uv run black .` from the repo root instead on any PRs you submit). 
