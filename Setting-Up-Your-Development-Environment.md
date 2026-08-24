@@ -24,4 +24,10 @@ There are a few requirements needed for easily running the test suite and buildi
       # For documentation development (read the docs)
       uv sync --extra dev --extra example-notebooks --extra doc
 ```
+3. **Register Your Kernel**: The notebook tests look for a kernel named `toponymy-uv` to run.
+
+```bash
+      uv run python -m ipykernel install --user --name toponymy-uv
+```
+
 3. **Install Ollama**: See https://ollama.com/download and `ollama pull llama3.2:1b`. Optional, but needed for running the full test suite locally.
