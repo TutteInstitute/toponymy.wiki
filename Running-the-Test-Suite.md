@@ -6,6 +6,12 @@ Toponmy  uses `pytest` and the tests live under `toponymy/tests/`. There are sev
 #### Running the tests
 Once your [development environment is set up](https://github.com/TutteInstitute/toponymy/wiki/Setting-Up-Your-Development-Environment), you're ready to run the test suite. 
 
+Sync to the latest environment: 
+
+```bash
+uv sync --extra dev
+```
+
 Run all tests:
 
 ```shell
