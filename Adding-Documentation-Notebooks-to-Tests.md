@@ -1,6 +1,6 @@
 All documentation notebooks in `toponymy/doc` are tested automatically on a weekly basis, or on PRs as relevant. This helps to keep the documentation and the code in sync. However, there are a few things that are necessary to make sure that a new notebook is test-friendly. 
 
-## 1. Make the notebook CI test friendly
+## 1. Make the notebook CI friendly
 1) All external LLM Namer calls should use `OpenAINamer` (it will be replaced by `OllamaNamer` in tests)
 2) Use an existing dataset and its corresponding load function (see `toponymy/tools/notebook_data_load.py` ). If you need another dataset, see [[Notebook Testing Reference]] for more on data load functions so you can add your own. Currently datasets include: 
 	* 20 newsgroups: `load_newsgroups`
