@@ -19,10 +19,10 @@ There are a few requirements needed for easily running the test suite and buildi
 
 ``` bash
       # Install the package in development mode
-      uv sync --extra dev --extra example-notebooks
+      uv sync --extra dev
 
       # For documentation development (read the docs)
-      uv sync --extra dev --extra example-notebooks --extra doc
+      uv sync --extra dev --extra doc
 ```
 3. **Register Your Kernel**: The notebook tests look for a kernel named `toponymy-uv` to run.
 
