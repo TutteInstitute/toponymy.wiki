@@ -21,8 +21,7 @@ New to the project? Start here:
 ## Testing and Debugging
 - **[[Running the Test Suite]]** — how to run unit, external, and notebook tests locally.
 - **[[Adding Documentation Notebooks to Tests]]** — how notebook examples get tested in CI, and how to add your own.
-- **[[Running Connection Tests]]** maybe belongs in Read the Docs
-- **[[Using Callback Hooks for Debugging LLM calls]]** maybe belongs in Read the Docs
+- **[Debugging and Observability Tools](https://toponymy.readthedocs.io/en/latest/debugging_llm_runs.html)** - how to use debugging and observability tools (in read the docs)
 
 ## Reference
 - **[[CI Configuration]]** — what runs where, and on what schedule.
