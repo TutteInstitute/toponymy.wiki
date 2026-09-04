@@ -12,7 +12,7 @@ Toponymy uses Sphinx with Read the Docs for documentation. Documentation is writ
    cd doc
    make html
 
-   # View the documentation (open _build/index.html in a browser)
+   # View the documentation (open _build/html/index.html in a browser)
 ```
 
 
