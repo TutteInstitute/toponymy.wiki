@@ -25,6 +25,7 @@ New to the project? Start here:
 ## Works in progress
 Rough proposals and specs for works in progress
 - **[[Toponymy Architecture]]** — give the internal architecture documentation a quick read
+- **[[Annotation Architecture]]** - rough notes on annotation/annotator/executors
 
 ## Reference
 - **[[CI Configuration]]** — what runs where, and on what schedule.
