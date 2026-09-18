@@ -16,12 +16,15 @@ New to the project? Start here:
 - **[[Setting Up Your Development Environment]]** — clone the repo, install dependencies
 - **[[Contributing a Pull Request]]** — the PR process, from branch to merge.
 - **[[Writing Documentation]]** — building the docs locally and what goes into writing documentation.
-- **[[Toponymy Architecture]]** — give the internal architecture documentation a quick read
 
 ## Testing and Debugging
 - **[[Running the Test Suite]]** — how to run unit, external, and notebook tests locally.
 - **[[Adding Documentation Notebooks to Tests]]** — how notebook examples get tested in CI, and how to add your own.
 - **[Debugging and Observability Tools](https://toponymy.readthedocs.io/en/latest/debugging_llm_runs.html)** - how to use debugging and observability tools (in read the docs)
+
+## Works in progress
+Rough proposals and specs for works in progress
+- **[[Toponymy Architecture]]** — give the internal architecture documentation a quick read
 
 ## Reference
 - **[[CI Configuration]]** — what runs where, and on what schedule.
