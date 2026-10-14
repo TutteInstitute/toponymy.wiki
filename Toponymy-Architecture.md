@@ -1,3 +1,10 @@
+> **Superseded**. This page records the v0.6 architecture proposal as of summer 2026. It has since evolved into the 
+> [Annotation Architecture](Annotation-Architecture), which is the current direction and should be read first. The work done under this 
+> proposal lives on the refactor branch and is the foundation 
+> for the annotation migration. This page is kept for background and may no longer match the code.
+
+
+
 ## Overview
 
 Toponymy builds hierarchical topic models from a collection of objects and a layered clustering structure.
