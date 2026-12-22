@@ -1,3 +1,5 @@
+WIP: The high-level API on the annotation branch
+
 **An annotator reads entries and writes entries into the Store. `Toponymy` runs a list of annotators and stores the results.** 
 
 ## Store Entries
