@@ -27,7 +27,7 @@ Encourage them to know that they're annotating a (hierarchical) clustering, thro
 Want to change the prompts and would like to change them (modify the template)
 
 ### Tier 3
-Want to create my own custom step by replacing or providing an additional annotator
+Want to create my own custom step by replacing or removing an annotator
 
 ### Tier 4
 Want to run with full control of my pipeline
