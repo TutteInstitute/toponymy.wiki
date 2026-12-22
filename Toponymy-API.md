@@ -59,7 +59,7 @@ topo.compute(rerun="incomplete")
 
 - An override replaces the default steps whose outputs it fully covers. No match or a partial match is an error.
 - `Skip(name)` removes the step that writes that entry. Errors if a later step requires it.
-- Use `overrides` or `steps`, not both.
+- Use `overrides` or `annotators`, not both.
 - `compute` takes a rerun parameter that can rerun if the `objects` (and `object_vectors`) are in the store and would initially support `["all", "incomplete"]` where `all` reruns everything, and `incomplete` reruns anything not finished (empty/failed that needs computing ). More options can be added later.
 
 ## Discovery
