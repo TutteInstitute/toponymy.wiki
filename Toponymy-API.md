@@ -74,7 +74,7 @@ Toponymy.default_annotators()                 # the default list of annotators
 
 #### `topo.annotators`
  
- A description of what will run after `init` so a user can update or change it before running. 
+ A description of what steps have been initialized so a user can update or change it before running. 
  
 ```
 Runs all of these on one layer of nodes, then moves up to the next,
